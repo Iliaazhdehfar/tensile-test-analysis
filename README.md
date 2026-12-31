@@ -1,6 +1,5 @@
 # Tensile Test of a Metallic Specimen (ASTM E8/E8M Framework)
 
-_This project demonstrates tensile-test analysis using an example dataset._
 
 **Author:** _[ Ilia Azhdehfar ]_ · **Course / Lab:** _[ Mechanics of Materials Laboratory ]_ · **Date:** _[ oct 2023 ]_
 
