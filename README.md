@@ -2,7 +2,7 @@
 
 _This project demonstrates tensile-test analysis using an example dataset._
 
-**Author:** _[your name]_ · **Course / Lab:** _[course name]_ · **Date:** _[date]_
+**Author:** _[ Ilia Azhdehfar ]_ · **Course / Lab:** _[ Mechanics of Materials Laboratory ]_ · **Date:** _[ oct 2023 ]_
 
 ## Abstract
 
