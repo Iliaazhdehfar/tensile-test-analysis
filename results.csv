@@ -1,0 +1,13 @@
+property,value,unit
+"Initial area A0",122.72,mm^2
+"Young's modulus E (fit)",199.8,GPa
+"Proportional limit (last fitted point)",243.6,MPa
+"Yield strength, 0.2 % offset",248.8,MPa
+"Maximum force",48.0,kN
+"Ultimate tensile strength",391.1,MPa
+"Strain at maximum force",10.0,%
+"True stress at maximum force",430.3,MPa
+"Modulus of resilience (sy^2/2E)",0.155,MJ/m^3
+"Energy density up to last point",55.7,MJ/m^3
+"Hollomon exponent n",0.203,-
+"Hollomon coefficient K",693,MPa
