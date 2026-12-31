@@ -1,7 +1,7 @@
 # Tensile Test of a Metallic Specimen (ASTM E8/E8M Framework)
 
 
-**Author:** _[ Ilia Azhdehfar ]_ · **Course / Lab:** _[ Mechanics of Materials Laboratory ]_ · **Date:** _[ oct 2023 ]_
+**Author:** _ Ilia Azhdehfar ]_ · **Course / Lab:**  Mechanics of Materials Laboratory · **Date:** _ oct 2023 _
 
 ## Abstract
 
